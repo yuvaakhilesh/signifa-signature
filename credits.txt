@@ -1,0 +1,196 @@
+node_modules/three/LICENSE
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+node_modules/@babylonjs/core/license.md
+# Apache License 2.0 (Apache)
+
+Apache License
+Version 2.0, January 2004
+<http://www.apache.org/licenses/>
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+## Definitions
+
+"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.
+
+"Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.
+
+"Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
+
+"You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License.
+
+"Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.
+
+"Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.
+
+"Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).
+
+"Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.
+
+"Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution."
+
+"Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.
+
+## Grant of Copyright License
+
+Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.
+
+## Grant of Patent License
+
+Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.
+
+## Redistribution
+
+You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:
+
+1. You must give any other recipients of the Work or Derivative Works a copy of this License; and
+
+2. You must cause any modified files to carry prominent notices stating that You changed the files; and
+
+3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and
+
+4. If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.
+
+You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.
+
+## Submission of Contributions
+
+Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.
+
+## Trademarks
+
+This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.
+
+## Disclaimer of Warranty
+
+Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
+
+## Limitation of Liability
+
+In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.
+
+## Accepting Warranty or Additional Liability
+
+While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.
+
+
+node_modules/@babylonjs/core/NOTICE.md
+Babylon.js
+Copyright 2023 The Babylon.js team
+
+The following components are included in this package:
+
+Draco Compression [v1.5.6](https://github.com/google/draco/tree/1.5.6)
+https://github.com/google/draco
+Licensed under the Apache 2.0 License
+
+Basis transcoder
+Copyright 2024 The Khronos Group (https://www.khronos.org/),
+Licensed under the Apache 2.0 license.
+
+GLSLang [v11.8.0](https://github.com/KhronosGroup/glslang/releases/tag/11.8.0)
+Copyright 2024 The Khronos Group (https://www.khronos.org/),
+Licensed under the Apache 2.0 license.
+
+TWGSL (https://github.com/BabylonJS/twgsl)
+Copyright 20221-2024 The Babylon.js team
+Licensed under the Apache 2.0 License
+
+meshoptimizer (https://github.com/zeux/meshoptimizer)
+Copyright (c) 2016-2026 Arseny Kapoulkine
+Licensed under the MIT License
+
+
+materials/benchmark/README.md
+# Living and dining asset sources
+
+The following assets are under the [Poly Haven CC0 license](https://polyhaven.com/license). The user-supplied reference images informed the design and have no role as runtime surfaces.
+
+| Asset | Attribution | Project treatment |
+|---|---|---|
+| [Sofa 03](https://polyhaven.com/a/sofa_03) | Fran Calvente | Original upholstered mesh rescaled to 2.24 × 0.88 × 0.88 m around the existing sofa footprint. Fringe cards removed. Scanned linen assigned. |
+| [Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | James Ray Cock | Detailed tufted mesh resized to 0.46 × 0.52 × 0.89 m. Four seats rotated into the table setting. Neutral upholstery and charcoal legs. |
+| [Potted Plant 02](https://polyhaven.com/a/potted_plant_02) | Rico Cilliers | Three source meshes fitted inside the existing 0.44 × 0.39 m planter collision envelope. Original UVs, with 512 px diffuse, opacity, normal and roughness maps. Cutout leaves export as glTF MASK. |
+| [Rough Linen](https://polyhaven.com/a/rough_linen) | colormass, photography. Rico Cilliers, processing. | Photographed roughness and normal detail at metre-scale UVs. Oat, umber and olive derivative colourways from the diffuse scan. |
+| [Marble 01](https://polyhaven.com/a/marble_01) | Rob Tuytel | Diffuse, normal, and ORM maps on the proposed stone-effect vitrified floor and stone accents. The brochure specifies vitrified flooring. |
+| [Balcony](https://polyhaven.com/a/balcony) | Greg Zaal | 2K HDRI for daylight, reflections, and the illustrative view through the living/dining glazing. It depicts a different site. |
+
+The Phase 4 vase and wood maps remain in use and are covered by the [Phase 4 ledger](../ASSET-LEDGER.md). The pendant, wall panels, fitted TV console, ceiling details, curtains, tabletop and artwork geometry are project-built. The proposed design leaves the brochure's openings and interior dimensions in place.
+
+The plant source Blend checksum is `163df1645574fbc0f35e72ee6d212552` (MD5 from the [Poly Haven file API](https://api.polyhaven.com/files/potted_plant_02)). The included small textures are reproducible with `blender/scripts/prepare_benchmark_foliage.py` and the 1K map set listed in the API.
+
+materials/botanical/README.md
+# Botanical and display sources
+
+All eight model sources and their maps are [Poly Haven CC0 assets](https://polyhaven.com/license). The folders contain the glTF 1K versions. The labelled foliage masks are the separate 1K PNG opacity maps supplied by the respective creators. No external resources are requested at runtime.
+
+- [Antique Ceramic Vase 01](https://polyhaven.com/a/antique_ceramic_vase_01) by James Ray Cock
+- [Brass Vase 04](https://polyhaven.com/a/brass_vase_04) by Rico Cilliers
+- [Fern 02](https://polyhaven.com/a/fern_02) by Rob Tuytel, Rico Cilliers
+- [Flower Gazania](https://polyhaven.com/a/flower_gazania) by James Ray Cock, Jenelle van Heerden
+- [Periwinkle Plant](https://polyhaven.com/a/periwinkle_plant) by Amal Kumar
+- [Potted Plant 01](https://polyhaven.com/a/potted_plant_01) by Rico Cilliers
+- [Potted Plant 04](https://polyhaven.com/a/potted_plant_04) by James Ray Cock
+- [Tea Set 01](https://polyhaven.com/a/tea_set_01) by James Ray Cock, Rico Cilliers, Jurita Burger
+
+
+materials/textures/README.md
+# Surface finishes
+
+Phase 2 uses the solid-colour material palette in [shell.json](../shell.json).
+
+Phase 4 uses the 1K Poly Haven sources in `polyhaven/` and the project maps in `phase4/`. Source colour maps use sRGB. Normal maps use OpenGL tangent-space convention. Packed ORM maps contain occlusion in red, roughness in green and metallic in blue. Spatial UVs use metre-repeat settings in the [Blender palette](../../blender/scripts/interior_materials.py).
+
+See the [asset ledger](../ASSET-LEDGER.md) for original sources and use.
+
+
+materials/ultra/README.md
+# Source assets for the Flat 04 Ultra fit-out
+
+The original GLBs in this directory are licensed [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Blender fits the meshes within the previously validated furniture reservations. Adjustment to separate width, height and depth preserves clearance and can change a particular asset's proportions.
+
+| Source model | Version | Placement |
+|---|---|---|
+| [Double Bed](https://tevy.dev/models/double-bed) | v1 | All three bedrooms |
+| [Nightstand](https://tevy.dev/models/nightstand) | v2 | Bedrooms and narrow balcony side table |
+| [Coffee Table](https://tevy.dev/models/coffee-table) | v1 | Drawing room and lounge |
+| [Dining Table](https://tevy.dev/models/dining-table) | v2 | Dining area |
+| [Toilet](https://tevy.dev/models/toilet) | v1 | All three bathrooms |
+| [Bathroom Vanity](https://tevy.dev/models/bathroom-vanity) | v1 | All three bathrooms |
+| [Washing Machine](https://tevy.dev/models/washing-machine) | v1 | Utility |
+| [Fridge Freezer](https://tevy.dev/models/refrigerator) | v2 | Kitchen |
+| [Rag Rug](https://tevy.dev/models/rag-rug) | v1 | Bedroom 1 |
+| [Kitchen Sink Base Unit](https://tevy.dev/models/kitchen-base-unit-sink) | v1 | South kitchen run |
+| [Oak Kitchen Open Shelf](https://tevy.dev/models/oak-kitchen-open-shelf) | v1 | Two east kitchen shelves |
+
+The checked-in sources are the free LOD0 models from the version-pinned tevy URLs. The preparation tool transcodes their authored KTX2 base-color, normal, and packed ORM atlases to PNG without changing resolution, then embeds the maps for Blender. It uses the open-source Basis Universal WASM transcoder and PNGJS. The browser packer publishes shared, mipmapped high and reduced-resolution textures. Asset maps delivered at less than 2K were kept at their authored resolution.
+
+[Marble 01](https://polyhaven.com/a/marble_01) and [Oak Veneer 01](https://polyhaven.com/a/oak_veneer_01) supply the 4K stone and joinery PBR scans. [Rough Linen](https://polyhaven.com/a/rough_linen) supplies the 2K upholstery and curtain scans. The flax colorway transforms the diffuse scan and retains the original surface frequencies and normal and roughness maps. The 4K [Balcony](https://polyhaven.com/a/balcony) HDR depicts an illustrative exterior. Poly Haven supplies these under [CC0](https://polyhaven.com/license). Its [Potted Plant 02](https://polyhaven.com/a/potted_plant_02) and [Sofa 03](https://polyhaven.com/a/sofa_03) are reused from the living benchmark in the drawing room and on the balconies.
+
+The supplied bedroom, kitchen and living reference images are validation references and do not appear on any scene surface.
+
+## Kitchen revision
+
+The counters, window returns, cooker backsplash and extractor use [White Marble](https://polyhaven.com/a/white_marble) by Poly Haven, [CC0](https://polyhaven.com/license). The 4096 px diffuse and packed ARM files are the source maps. The published manifest supplies no normal texture for this polished stone. The other kitchen assets retain the licences listed above. Blender builds the oven, lights, drawer details, crockery, chopping boards and induction surfaces locally.

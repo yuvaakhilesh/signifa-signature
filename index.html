@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23202d26'/%3E%3Ctext x='9' y='24' font-size='24' fill='ivory'%3ES%3C/text%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202d26">
+  <title>Flat 04 Walkthrough · Signifa Signature</title>
+  <script type="module" crossorigin src="/signifa-signature/assets/index-DVO9R2LU.js"></script>
+  <link rel="modulepreload" crossorigin href="/signifa-signature/assets/rolldown-runtime-P3Pd_6ND.js">
+  <link rel="stylesheet" crossorigin href="/signifa-signature/assets/index-Cc9YI8uK.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="monogram" aria-hidden="true">S</span><span>Signifa <i>Signature</i></span></div>
+    <div class="property"><strong>Flat 04</strong><span>3 BHK · North-facing</span></div>
+    <nav aria-label="Camera mode" class="modes">
+      <button data-view="walk" aria-pressed="true">Walkthrough</button>
+      <button data-view="dollhouse" aria-pressed="false">Dollhouse</button>
+      <button data-view="plan" aria-pressed="false">Floor plan</button>
+      <button id="measure" aria-pressed="false" disabled>Measure</button>
+    </nav>
+    <button id="fullscreen" aria-pressed="false">Fullscreen</button>
+  </header>
+  <main id="viewport" aria-label="Interactive apartment walkthrough">
+    <div id="load-state" role="status"><span id="load-text">Loading Flat 04…</span><progress id="load-progress" max="100" value="0" aria-label="Loading progress"></progress></div>
+    <div id="labels" aria-hidden="true" hidden></div>
+    <div id="interface" hidden>
+      <section class="info-pane">
+        <details id="room-info">
+          <summary>Room details <span id="room-summary"></span></summary>
+          <div class="info-body">
+            <h1 id="room-name">Shared corridor</h1>
+            <p id="room-feature"></p>
+            <div class="measurement"><span id="room-dimensions"></span><strong id="room-area"></strong></div>
+            <p id="room-confidence"></p>
+            <div class="units" role="group" aria-label="Measurement units">
+              <button data-unit="imperial" aria-pressed="true">ft / in</button>
+              <button data-unit="metric" aria-pressed="false">Metric</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="map-pane">
+        <details id="map-panel">
+          <summary>Apartment map <span>↑ N</span></summary>
+          <div id="map-stage"><canvas id="minimap" aria-label="North-up plan and live camera position"></canvas><div id="map-labels"></div></div>
+          <label class="room-select">Go to room<select id="room-select"><option value="">Select room</option></select></label>
+        </details>
+      </section>
+      <section id="welcome" aria-label="Flat entrance">
+        <p class="eyebrow">Signifa Signature</p>
+        <h2>Explore Flat 04</h2>
+        <p>Enter from the shared corridor and walk through the apartment.</p>
+        <button id="enter" class="primary">Enter apartment <span aria-hidden="true">→</span></button>
+      </section>
+      <div class="navigation-panel">
+        <p id="navigation-feedback" role="status"></p>
+        <div id="tour" class="tour">
+          <div class="tour-copy"><span id="tour-progress"></span><strong id="tour-stop"></strong></div>
+          <div class="tour-actions">
+            <button id="previous" aria-label="Previous stop">‹</button>
+            <button id="play">Play tour</button>
+            <button id="next" aria-label="Next stop">›</button>
+          </div>
+          <button id="restart">Restart</button>
+        </div>
+        <p id="hint">Drag to look · Click the floor to walk · WASD or arrows</p>
+      </div>
+      <div id="touch-pad" role="group" aria-label="Hold to move">
+        <button data-move="left" aria-label="Move left">←</button><button data-move="forward" aria-label="Move forward">↑</button>
+        <button data-move="back" aria-label="Move backward">↓</button><button data-move="right" aria-label="Move right">→</button>
+      </div>
+      <nav id="room-strip" aria-label="Jump to a room" hidden></nav>
+      <div class="options">
+        <button id="rooms-toggle" aria-pressed="false" aria-controls="room-strip">Rooms</button>
+        <label class="lighting-select">Light <select id="lighting" aria-label="Lighting preset">
+          <option value="morning">Morning</option><option value="afternoon" selected>Afternoon</option>
+          <option value="sunset">Sunset</option><option value="night">Night</option>
+        </select></label>
+        <button id="furniture" aria-pressed="true">Furnished</button>
+        <button id="reset">Reset view</button>
+        <button id="screenshot">Save photo</button>
+        <details id="enquiry">
+          <summary>Enquire</summary>
+          <div class="enquiry-body"></div>
+        </details>
+        <button id="hide-ui">Hide controls</button>
+        <details id="settings">
+          <summary>Settings</summary>
+          <div class="settings-body">
+            <label>Walking speed <output id="speed-value">1.15 m/s</output><input id="speed" type="range" min=".50" max="1.65" step=".05" value="1.15"></label>
+            <label>Eye height <output id="eye-value">1.62 m</output><input id="eye" type="range" min="1.20" max="1.85" step=".01" value="1.62"></label>
+            <label><input id="reduce" type="checkbox"> Reduced motion</label>
+            <label><input id="ceilings" type="checkbox"> Ceilings</label>
+            <label><input id="room-labels" type="checkbox" checked> Room labels</label>
+          </div>
+        </details>
+      </div>
+    </div>
+    <button id="show-ui" hidden>Show controls</button>
+  </main>
+</body>
+</html>
